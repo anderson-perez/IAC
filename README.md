@@ -27,10 +27,15 @@ IAC
 │    └── Fundamentos_CNN_Keras.ipynb
 │    └── Fundamentos_de_YOLO.ipynb
 │    └── Exemplo_YOLO_Colab.ipynb
+│    └── Fundamentos_RNN.ipynb
+│    └── Exemplo_Geracao_Letra_Musicas_RNN.ipynb
 │
 ├── 5 - Aprendizado por Reforço
 │    └── Aprendizado_por_Reforço_Métodos_Tabulares.ipynb
 │    └── Aprendizado_por_Reforço_DQN_PPO.ipynb
+│
+├── 6 - IA Generativa
+│    └── Fundamentos_Transformer_Keras.ipynb
 │
 ├── A0 - Fundamentos Matemáticos
 │    └── Fundamentos_Matemáticos.ipynb
